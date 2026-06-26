@@ -42,8 +42,8 @@ import aiohttp
 init(autoreset=True)
 
 TOKEN = "8894433849:AAEqIYM07rYlJE1W2I0bnnX68Uqds4lD3Os"
-ADMIN_ID = 7266947118
-KEY_PREFIX = "MIKAI"
+ADMIN_ID =7266947118
+KEY_PREFIX ="MIKAI"
 
 ACCESS_FILE = "access.json"
 KEYS_FILE = "keys.json"
